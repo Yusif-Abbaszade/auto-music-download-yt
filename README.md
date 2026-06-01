@@ -22,7 +22,7 @@ A Python script that automatically downloads audio from YouTube videos and conve
 ### 1. Clone or download this project
 ```bash
 git clone <repository-url>
-cd mahni
+cd auto-music-download-yt
 ```
 
 ### 2. Install Python dependencies
@@ -81,7 +81,7 @@ Downloaded MP3 files will be saved in the `downloads/` folder.
 ## File Structure
 
 ```
-mahni/
+auto-music-download-yt/
 ├── script.py           # Main Python script
 ├── musics.txt          # List of YouTube URLs to download
 ├── downloads/          # Output folder for MP3 files
